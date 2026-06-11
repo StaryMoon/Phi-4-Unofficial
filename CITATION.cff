@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this unofficial implementation, please cite the original paper."
+title: "Phi-4-Unofficial"
+authors:
+  - family-names: "Liu"
+    given-names: "Minghao"
+repository-code: "https://github.com/StaryMoon/Phi-4-Unofficial"
+license: "MIT"
+date-released: "2026-06-11"
+references:
+  - type: article
+    title: "Phi-4 Technical Report"
+    authors:
+      - name: "Marah Abdin et al."
+    year: 2025
+    url: "https://arxiv.org/abs/2412.08905"
